@@ -35,12 +35,12 @@
 
 # Compile source code.
 
-    * The first time you build our modified Chromium/Blink you should do a clean build by executing the following:
+* The first time you build our modified Chromium/Blink you should do a clean build by executing the following:
 
-        `ninja -C out/Debug -t clean`
+   `ninja -C out/Debug -t clean`
 
-        `./build/gyp_chromium`
+   `./build/gyp_chromium`
 
-        `ninja -C out/Debug chrome`
+   `ninja -C out/Debug chrome`
 
-    * See the [running instruction].
+* See the [running instruction].
