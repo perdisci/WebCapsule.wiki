@@ -11,11 +11,11 @@
 These instructions have been tested on Ubuntu version XXX
 
 
-* Start the terminal as follows:
+* Start Chromium as follows:
 
   `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "URL-TO-VISIT"`
 
-* Start the WebCapsule's devtools clinet and connect to Chrome
+* Start WebCapsule's `devtools_client.py` and connect to Chrome
 `python devtools_client.py http://localhost:54321/json`
         
 * On the devtools_client console, type the following commands to get started:
