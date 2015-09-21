@@ -13,13 +13,13 @@
      `gclient sync`
    * Checkout the Chromium LKGR branch.
 
-            `cd "$CHROMIUM_DIR"`
+     `cd "$CHROMIUM_DIR"`
 
-            `git checkout -b lkgr origin/lkgr`
+     `git checkout -b lkgr origin/lkgr`
 
-            `git pull`
+     `git pull`
 
-            `gclient sync`
+     `gclient sync`
    * Reset the Chromium to the tested working version by executing:
         
         `cd "$CHROMIUM_DIR"`
