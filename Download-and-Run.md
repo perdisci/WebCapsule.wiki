@@ -38,7 +38,7 @@ These instructions have been tested on Ubuntu version XXX
 
     5. Start the browser and `devtools_client` again:
 
-       `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "about:blank" > logs.tmp`
+       `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "about:blank" >& logs.tmp`
 
        `python devtools_client.py http://localhost:54321/json`
 
