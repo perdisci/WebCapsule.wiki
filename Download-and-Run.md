@@ -3,35 +3,34 @@
 
 * The binaries for in-memory recrod&replay mode can be downloaded from here
 * The binaries for offloading recrod&replay mode can be downloaded from here
-* Download WebCapsule's `devtools_client.py`
-* Exact them into the same directory???? WHAT IS THE SAME DIRECTORY?
+* Download WebCapsule's `devtools_client`
 
 # Running WebCapsule 
 
 These instructions have been tested on Ubuntu version XXX
 
-
 * Start Chromium as follows:
 
   `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "URL-TO-VISIT"`
 
-* Start WebCapsule's `devtools_client.py` and connect to Chrome
-`python devtools_client.py http://localhost:54321/json`
+* Start WebCapsule's `devtools_client` and connect to Chrome
+
+  `python devtools_client.py http://localhost:54321/json`
         
-* On the devtools_client console, type the following commands to get started:
+* On the `devtools_client` console, type the following commands to get started:
             
-* * For in-memory record&replay mode:
-                    Choose a tab you want to record. Usually type:
-                    0
-                    Start recording by typing in:
-                    StartRecording
-                    Browse the internet.
-                    When you want to stop recording, type in:
-                    StopRecording
-                    start replaying the trace that you just recorded by typing in:
-                    StartReplay
-            In offloading mode:
-                Do step 1-4 as in memory mode.
+  * For in-memory record&replay mode:
+                    
+    1. Load a website (e.g., wikipedia.org)
+    2. Choose the tab you want to record (e.g., type `0`)
+    3. Start recording by typing `StartRecording`
+    4. Do some browsing (e.g., navigate through different pages on wikipedia.org)
+    5. When you are ready to stop recording, type `StopRecording`
+    6. To start replaying the trace that you just recorded, type `StartReplay`
+
+  * For the offloading record&replay mode:
+    1. Follow steps 1-4 as for the in-memory mode.
+
                 Close the browser after stoprecording
                 In the terminal, run the following command:
                 python offloading_assembler.py offloaded-data-.txt > website.dump
