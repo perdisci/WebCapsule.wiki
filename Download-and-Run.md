@@ -1,11 +1,16 @@
 
-# Running WebCapsule on Ubuntu 
+# Downloading and Setup WebCapsule's Binaries
+
+* The binaries for in-memory recrod&replay mode can be downloaded from here
+* The binaries for offloading recrod&replay mode can be downloaded from here
+* Download WebCapsule's `devtools_client.py`
+* Exact them into the same directory???? WHAT IS THE SAME DIRECTORY?
+
+# Running WebCapsule 
 
 These instructions have been tested on Ubuntu version XXX
 
-* Download the binary for in memory mode here and for offloading mode here.
-* Download the devtool here.
-* Exact them into the same directory???? WHAT IS THE SAME DIRECTORY?
+
 * Start the terminal as follows:
 
   `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "URL-TO-VISIT"`
