@@ -37,8 +37,11 @@ These instructions have been tested on Ubuntu version XXX
        `python offloading_assembler.py offloaded-data-TIMESTAMP.txt > website.dump`
 
     5. Start the browser and `devtools_client` again:
-       `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "about:blank"`
+
+       `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "about:blank" > logs.tmp`
+
        `python devtools_client.py http://localhost:54321/json`
+
     6. In the `devtools_client`, choose tab 0 by typing `0`
     7. Load the offloaded browsing trace: `LoadRecording website.dump`
     8. Start replaying the trace: `StartReplay`
