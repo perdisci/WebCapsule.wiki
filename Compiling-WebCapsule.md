@@ -2,9 +2,11 @@
 
 * Download and configure depot_tools
 * Download chromium/blink code
-            At checkout to initially fetch the code use:
-            fetch --nohooks chromium --nosvn=True
-            cd "$CHROMIUM_DIR"
+   * At checkout to initially fetch the code use:
+
+     `fetch --nohooks chromium --nosvn=True`
+
+     `cd "$CHROMIUM_DIR"`
             sudo ./build/install-build-deps.sh
             gclient sync
             Checkout the Chromium LKGR branch.
