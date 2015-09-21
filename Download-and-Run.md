@@ -31,19 +31,15 @@ These instructions have been tested on Ubuntu version XXX
   * For the offloading record&replay mode:
     1. Follow steps `a-e` as for the in-memory mode.
     2. Type `DumpRecording FILENAME`, where `FILENAME` is the name of your browsing trace file
-
-                Close the browser after stoprecording
-                In the terminal, run the following command:
-                python offloading_assembler.py offloaded-data-.txt > website.dump
-                Start the browser and devtool again by:
-                ./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "about:blank"
-                python devtools_client.py http://localhost:54321/json
-                In the devtool, choose tab 0 by typing
-                0
-                Load the offloaded recording trace by:
-                LoadRecording website.dump
-                start replaying the trace by typing in:
-                StartReplay
+    3. Close the browser
+    4. In the terminal, run the following command:
+       `python offloading_assembler.py offloaded-data-.txt > website.dump`
+    5. Start the browser and `devtools_client` again:
+       `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "about:blank"`
+       `python devtools_client.py http://localhost:54321/json`
+    6. In the `devtools_client`, choose tab 0 by typing `0`
+    7. Load the offloaded browsing trace: `LoadRecording website.dump`
+    8. Start replaying the trace: `StartReplay`
     Running WebCapsule on Android
         Download the binary for in memory mode here and for offloading mode here.
         Use the same devtool package
