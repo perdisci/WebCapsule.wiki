@@ -14,4 +14,4 @@
   `./build/android/adb_run_chrome_shell`
 * Setup port forwarding to `chrome_shell`'s `devtools`.
   `adb forward tcp:54321 localabstract:chrome_shell_devtools_remote`
-* Start WebCapsule's `devtools_client` and following the same steps listed in [Running WebCapsule](#) 
+* Start WebCapsule's `devtools_client` and following the same steps listed in [Running WebCapsule](https://github.com/perdisci/WebCapsule/wiki/Download-and-Run) 
