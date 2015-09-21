@@ -43,4 +43,4 @@
 
    `ninja -C out/Debug chrome`
 
-* See the [running instruction].
+* See the [running instruction](https://github.com/perdisci/WebCapsule/wiki/Download-and-Run).
