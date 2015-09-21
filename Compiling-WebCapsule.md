@@ -1,7 +1,7 @@
 # Downloading Chromium's sources
 
-* Download and configure depot_tools
-* Download chromium/blink code
+* Download and configure [depot_tools](http://dev.chromium.org/developers/how-tos/install-depot-tools)
+* Download chromium/blink [code](http://www.chromium.org/developers/how-tos/get-the-code)
    * At checkout to initially fetch the code use:
 
      `fetch --nohooks chromium --nosvn=True`
