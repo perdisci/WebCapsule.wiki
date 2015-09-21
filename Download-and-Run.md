@@ -33,7 +33,9 @@ These instructions have been tested on Ubuntu version XXX
     2. Type `DumpRecording FILENAME`, where `FILENAME` is the name of your browsing trace file
     3. Close the browser (alternatively, type `Exit` in the `devtools_client` command line)
     4. In the terminal, run the following command (`TIMESTAMP` should be replaced with the timestamp of the latest offloaded data file):
+
        `python offloading_assembler.py offloaded-data-TIMESTAMP.txt > website.dump`
+
     5. Start the browser and `devtools_client` again:
        `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "about:blank"`
        `python devtools_client.py http://localhost:54321/json`
