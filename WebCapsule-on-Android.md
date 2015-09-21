@@ -1,5 +1,5 @@
 # Downloading WebCapsule
-* Download the `ChromeShell` APK for _in-memory mode_ from here, and for _offloading mode_ from here.
+* Download the `ChromeShell` APK for _in-memory mode_ from [here](http://webcapsule.org/wp-content/uploads/2015/09/ChromeShell_in-memory.apk), and for _offloading mode_ from [here](http://webcapsule.org/wp-content/uploads/2015/09/ChromeShell_offloading.apk).
 * Use the same `devtools_client.py` as for the Linux version of WebCapsule
 
 # Running WebCapsule on Android
