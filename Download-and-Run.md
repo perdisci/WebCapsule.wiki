@@ -7,7 +7,7 @@
 
 # Running WebCapsule 
 
-These instructions have been tested on Ubuntu version XXX
+These instructions have been tested on Ubuntu 14.04.3 LTS
 
 * Start Chromium as follows:
 
