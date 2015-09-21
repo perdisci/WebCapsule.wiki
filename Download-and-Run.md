@@ -1,5 +1,8 @@
 
-# Running WebCapsule on Ubuntu (tested on Ubuntu XXX)
+# Running WebCapsule on Ubuntu 
+
+These instructions have been tested on Ubuntu version XXX
+
 * Download the binary for in memory mode here and for offloading mode here.
 * Download the devtool here.
 * Exact them into the same directory???? WHAT IS THE SAME DIRECTORY?
