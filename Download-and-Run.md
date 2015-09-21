@@ -29,7 +29,8 @@ These instructions have been tested on Ubuntu version XXX
     6. To start replaying the trace that you just recorded, type `StartReplay`
 
   * For the offloading record&replay mode:
-    1. Follow steps 1-4 as for the in-memory mode.
+    1. Follow steps `a-e` as for the in-memory mode.
+    2. Type `DumpRecording FILENAME`, where `FILENAME` is the name of your browsing trace file
 
                 Close the browser after stoprecording
                 In the terminal, run the following command:
