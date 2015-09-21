@@ -40,18 +40,3 @@ These instructions have been tested on Ubuntu version XXX
     6. In the `devtools_client`, choose tab 0 by typing `0`
     7. Load the offloaded browsing trace: `LoadRecording website.dump`
     8. Start replaying the trace: `StartReplay`
-    Running WebCapsule on Android
-        Download the binary for in memory mode here and for offloading mode here.
-        Use the same devtool package
-        Connect a bluetooth keyboard to the device.
-        Install “Null Input Method” app (https://play.google.com/store/apps/details?id=com.apedroid.hwkeyboardhelperfree&hl=en) from Google Play.
-        Switch the default input method to Null Input Method to disable the virtual keyboard completely.
-        Connect your Android device to your PC
-        Install Chrome Shell to the device.
-        ./build/android/adb_install_apk.py --apk ChromeShell.apk
-        Start chrome_shell on the device
-        . build/android/envsetup.sh
-        ./build/android/adb_run_chrome_shell
-        Setup port forwarding to chrome_shell devtools.
-        adb forward tcp:54321 localabstract:chrome_shell_devtools_remote
-        Start the devtool and following the steps from step 5 under “Running WebCapsule on Ubuntu”
