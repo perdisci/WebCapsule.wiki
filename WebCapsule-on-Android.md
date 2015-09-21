@@ -7,7 +7,7 @@
 * Install the [Null Input Method app](https://play.google.com/store/apps/details?id=com.apedroid.hwkeyboardhelperfree&hl=en) from Google Play.
 * Switch the default input method on the device to Null Input Method, so to disable the virtual keyboard completely.
 * Connect your Android device to your PC
-* Checkout the Chromium code with the instruction [here](#).
+* Checkout the Chromium code with the instruction [here](https://github.com/perdisci/WebCapsule/wiki/Compiling-WebCapsule).
 * Install ChromeShell to the device: 
   `./build/android/adb_install_apk.py --apk ChromeShell.apk`
 * Start chrome_shell on the device:
