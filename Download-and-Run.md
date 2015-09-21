@@ -1,13 +1,18 @@
+
 # Running WebCapsule on Ubuntu (tested on Ubuntu XXX)
 * Download the binary for in memory mode here and for offloading mode here.
 * Download the devtool here.
 * Exact them into the same directory???? WHAT IS THE SAME DIRECTORY?
 * Start the terminal as follows:
+
   `./chrome --safebrowsing-disable-auto-update --remote-debugging-port=54321 "URL-TO-VISIT"`
-        Start the devtool and connect to Chrome
-        python devtools_client.py http://localhost:54321/json
-        On the console of devtool, type the following command to get started:
-            In memory mode:
+
+* Start the WebCapsule's devtools clinet and connect to Chrome
+`python devtools_client.py http://localhost:54321/json`
+        
+* On the devtools_client console, type the following commands to get started:
+            
+* * For in-memory record&replay mode:
                     Choose a tab you want to record. Usually type:
                     0
                     Start recording by typing in:
