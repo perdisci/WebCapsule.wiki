@@ -1,7 +1,7 @@
 # Downloading Chromium's sources
 
-        Download and configure depot_tools
-        Download chromium/blink code
+* Download and configure depot_tools
+* Download chromium/blink code
             At checkout to initially fetch the code use:
             fetch --nohooks chromium --nosvn=True
             cd "$CHROMIUM_DIR"
