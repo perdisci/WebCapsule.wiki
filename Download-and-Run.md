@@ -1,5 +1,5 @@
 
-# Download and Setup WebCapsule's Binaries
+# Download WebCapsule's Binaries
 
 * The binaries for in-memory recrod&replay mode can be downloaded from here
 * The binaries for offloading recrod&replay mode can be downloaded from here
