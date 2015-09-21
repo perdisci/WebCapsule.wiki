@@ -1,9 +1,9 @@
 
 # Download WebCapsule's Binaries
 
-* The binaries for in-memory recrod&replay mode can be downloaded from here
-* The binaries for offloading recrod&replay mode can be downloaded from here
-* Download WebCapsule's `devtools_client`
+* The binaries for in-memory recrod&replay mode can be downloaded [from here](#)
+* The binaries for offloading recrod&replay mode can be downloaded [from here](#)
+* Download WebCapsule's [`devtools_client` scripts](#)
 
 # Running WebCapsule 
 
