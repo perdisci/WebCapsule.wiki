@@ -31,8 +31,7 @@
         `git pull`
 
         `gclient sync`
-
-*Download the code of WebCapsule. Copy it on $CHROMIUM_DIR.
+* Download the code of WebCapsule. Copy it on $CHROMIUM_DIR.
 # Compile source code.
         The first time you build our modified Chromium/Blink you should do a clean build by executing the following:
         ninja -C out/Debug -t clean
