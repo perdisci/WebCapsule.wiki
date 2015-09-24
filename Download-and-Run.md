@@ -1,9 +1,9 @@
 
 # Download WebCapsule's Binaries
 
-* The binaries for in-memory recrod&replay mode can be downloaded [from here](http://webcapsule.nis.cs.uga.edu/wp-content/uploads/2015/09/WebCapsule_Ubuntu_in-memory.tar.gz)
-* The binaries for offloading recrod&replay mode can be downloaded [from here](http://webcapsule.nis.cs.uga.edu/wp-content/uploads/2015/09/WebCapsule_Ubuntu_offloading.tar.gz)
-* Download WebCapsule's [`devtools_client` scripts](http://webcapsule.nis.cs.uga.edu/wp-content/uploads/2015/09/devtool.tar.gz)
+* The binaries for in-memory recrod&replay mode can be downloaded [from here](https://github.com/perdisci/WebCapsule/blob/master/bin/WebCapsule_Ubuntu_in-memory.tar.gz)
+* The binaries for offloading recrod&replay mode can be downloaded [from here](https://github.com/perdisci/WebCapsule/blob/master/bin/WebCapsule_Ubuntu_offloading.tar.gz)
+* Download WebCapsule's [`devtools_client` scripts](https://github.com/perdisci/WebCapsule/tree/master/devtools_client)
 
 # Running WebCapsule 
 
