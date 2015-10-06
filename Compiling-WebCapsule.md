@@ -40,7 +40,7 @@
 
    `ninja -C out/Debug -t clean`
 
-   `./build/gyp_chromium`
+   `./build/gyp_chromium -D"component=shared_library"`
 
    `ninja -C out/Debug chrome`
 
