@@ -32,7 +32,7 @@
 
         `gclient sync`
 
-* Download [WebCapsule source code](https://github.com/perdisci/WebCapsule/tree/master/src) and copy it over $CHROMIUM_DIR. Notice that WebCapsule's code includes changes to a number of files in the Chromium source code, as well as the addition of several new files under `src/third-party/WebKit/Source/core/inspector/`.
+* Download [WebCapsule's source code](https://github.com/perdisci/WebCapsule/tree/master/src) and copy it over $CHROMIUM_DIR. Notice that WebCapsule's code includes changes to a number of files in the Chromium source code, as well as the addition of several new files under `src/third-party/WebKit/Source/core/inspector/`. Our source code release only enables the "in memory" record and replay mode. We are planning to release the real-time offloading code at a later date.
 
 # Compile source code.
 
@@ -44,4 +44,4 @@
 
    `ninja -C out/Debug chrome`
 
-* See the [running instruction](https://github.com/perdisci/WebCapsule/wiki/Download-and-Run).
+* See the [running instructions](https://github.com/perdisci/WebCapsule/wiki/Download-and-Run).
